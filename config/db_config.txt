@@ -1,0 +1,11 @@
+# Factory Data Source Configuration
+# Format: <FACTORY_CODE>  <relative/absolute path to data file>
+# Supported formats: .csv  .txt  .xlsx  .xls
+# Lines starting with # are comments
+
+TY  data/TY_production.xlsx
+GL  data/GL_production.csv
+
+# Add more factories below:
+# SH  data/SH_production.xlsx
+# KH  /absolute/path/to/KH_data.xlsx

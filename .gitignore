@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+outputs/*.png
+data/*.xlsx
+data/*.csv
+data/*.txt
+data/*.xls
+!data/.gitkeep
